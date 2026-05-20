@@ -1,0 +1,65 @@
+
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #FFFDF7;
+  color: #3B2A1A;
+  -webkit-font-smoothing: antialiased;
+  font-size: 15px;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+}
+
+/* Heading pakai Fraunces */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Fraunces', serif;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+/* Semua elemen ikut font body secara default */
+input, textarea, button, select {
+  font-family: 'DM Sans', sans-serif;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #FAF0E8; }
+::-webkit-scrollbar-thumb { background: #D4956A; border-radius: 4px; }
+
+.admin-kanban-board {
+  scrollbar-width: thin;
+  scrollbar-color: #D4956A #FAF0E8;
+}
+
+.admin-kanban-card:active {
+  cursor: grabbing !important;
+}
+
+@media (max-width: 768px) {
+  .desktop-only { display: none !important; }
+}
+@media (min-width: 769px) {
+  .mobile-only { display: none !important; }
+}
+
+@media (max-width: 860px) {
+  .checkout-grid,
+  .admin-main-grid,
+  .admin-stats-grid,
+  .admin-kanban-board,
+  .order-history-card {
+    grid-template-columns: 1fr !important;
+  }
+
+  .admin-kanban-board {
+    overflow-x: visible !important;
+  }
+
+  .order-history-card > div:last-child {
+    text-align: left !important;
+  }
+}
